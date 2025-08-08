@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  background-color: #b3d1ef;
+  color: #6f0e5b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+}
+.logo-title img {
+  height: 50px;
+  margin-right: 10px;
+}
+.logo-title h1 {
+  font-size: 24px;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav a {
+  color: rgb(86, 12, 98);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+.nav a:hover {
+  background-color: #9c669d;
+  color: #003366;
+}
+
+.section {
+  padding-top: 100px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home {
+  background-image: url("https://media.istockphoto.com/id/1434278254/vector/blue-and-pink-light-panoramic-defocused-blurred-motion-gradient-abstract-background-vector.jpg?s=612x612&w=0&k=20&c=_KXodNw25trgE0xDe0zFnzNiofFgV50aajKpcI9x_8I=");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+}
+
+.booking {
+  background-image: url("https://www.shutterstock.com/image-vector/train-ticket-booking-through-mobile-260nw-2251245811.jpg");
+  background-size: cover;
+  background-position: center;
+  color: rgb(62, 2, 55);
+  text-shadow: 1px 1px 4px black;
+}
+
+
+
+.contact {
+  background-size: cover;
+  background-position: center;
+  color: rgb(60, 6, 67);
+  text-shadow: 1px 1px 4px black;
+}
+
+
+.login-box {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  width: 280px;
+  margin-top: 20px;
+}
+.login-box h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #003366;
+}
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+.login-box button {
+  width: 100%;
+  padding: 8px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-box button:hover {
+  background-color: #ebdeab;
+  color: black;
+}
